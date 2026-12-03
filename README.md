@@ -1,4 +1,4 @@
-# Lab 4 – Prompt Quizzer
+#Prompt Quizzer
 
 ## Description
 A JavaScript quiz game that runs in the browser using `prompt()` and `alert()`. It asks predefined questions, checks the answers, keeps score and displays the final result.
